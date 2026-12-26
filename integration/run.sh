@@ -9,7 +9,7 @@
 # COMPATIBILITY.md).
 #
 # assert WANT ARGS... [< STDIN]  — yup-split must produce WANT exactly.
-set -eu
+set -o errexit -o nounset
 
 fails=0
 
